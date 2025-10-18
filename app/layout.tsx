@@ -14,8 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Top10dle - Daily Top 10 Guessing Game",
-  description:
-    "Can you guess today's Top 10? A daily ranking guessing game",
+  description: "Can you guess today's Top 10? A daily ranking guessing game",
 };
 
 export default function RootLayout({

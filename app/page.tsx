@@ -401,23 +401,28 @@ export default function Home() {
         </div>
       )}
 
+      {/* Header */}
+      <header
+        className="px-4 py-4 md:py-5"
+        style={{ backgroundColor: "#18181b" }}
+      >
+        <div className="container mx-auto max-w-5xl flex items-center justify-between">
+          <h1 className="text-2xl md:text-3xl font-bold text-white tracking-tight">
+            TOP10dle
+          </h1>
+          <button
+            onClick={() => setShowHowToPlay(true)}
+            className="px-5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm transition-all shadow-md"
+            aria-label="How to play"
+          >
+            How to Play
+          </button>
+        </div>
+      </header>
+
       <div className="flex-1 container mx-auto px-4 py-8 max-w-5xl flex items-stretch">
         <div className="bg-black rounded-2xl p-8 shadow-2xl w-full flex flex-col">
-          {/* Header */}
-          <header className="flex items-center justify-between mb-6">
-            <h1 className="text-2xl md:text-3xl font-bold text-white tracking-tight">
-              TOP10dle
-            </h1>
-            <button
-              onClick={() => setShowHowToPlay(true)}
-              className="w-10 h-10 rounded-full border-2 border-slate-600/50 text-slate-300 hover:bg-slate-800/50 hover:border-emerald-500/50 hover:text-emerald-400 transition-all flex items-center justify-center font-bold text-xl shadow-md"
-              aria-label="How to play"
-            >
-              ?
-            </button>
-          </header>
-
-          <p className="text-center text-2xl md:text-4xl font-semibold text-white mt-8 mb-8">
+          <p className="text-center text-2xl md:text-4xl font-semibold text-white mt-4 mb-8">
             Top 10 Highest Grossing Movies
           </p>
 
@@ -697,7 +702,10 @@ export default function Home() {
       </div>
 
       {/* Footer */}
-      <footer className="py-6 text-center border-t border-slate-800/50">
+      <footer
+        className="py-6 text-center"
+        style={{ backgroundColor: "#18181b" }}
+      >
         <p className="text-sm text-slate-500">© DailyPlay Studios 2025</p>
       </footer>
 
